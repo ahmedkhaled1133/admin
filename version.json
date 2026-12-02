@@ -1,9 +1,1 @@
-{
- "versionCode": 1,
- "versionName": "1.0",
- "apk": "https://ahmedkhaled1133.github.io/admin/1-1-admin-1.0.apk",
- "apkFallback": "https://ahmedkhaled1133.github.io/admin/1-1-admin-1.0.apk",
- "sha256": "512cfaac83ba8c339e4925d32c7cc07342b59a5aedd1722209c1cbfd268f3f0e",
- "size": 1027580,
- "notes": "لوحة التحكم: نسخة أولى"
-}
+{"versionCode": 2, "versionName": "2.0", "apk": "https://ahmedkhaled1133.github.io/admin/2-1-admin-2.0.apk", "apkFallback": "https://ahmedkhaled1133.github.io/admin/2-1-admin-2.0.apk", "sha256": "e44c3a43f8667d162e2281780616d7649de020c7e522fa39aaa33a440a66dc5f", "size": 1043964, "notes": "لوحة تحكم native كاملة: بدون WebView، شاشات وقوائم حقيقية"}
